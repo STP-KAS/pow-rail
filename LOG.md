@@ -175,3 +175,14 @@ The test is the best tool, not a reason to sequence everything on Kaspa. `NODE.m
 The author asked whether, for security, a customer can follow the chain on their own, firewalled, and whether testnet or mainnet is the reasonable network.
 
 `NODE.md` says the customer runs a mainnet node behind their firewall, outbound only, and does not mine. The file stays on disk. The seal is public only after it is broadcast. Testnet stays the dry run. The TN10 note still has no txid. A private chain the customer floats is not the public clock, so it is not the reasonable choice. No node was started. Nothing was broadcast.
+
+## 2026-12-20, live Testnet-10 execution (public nodes, v2.1.0)
+
+We ran the first live Testnet-10 execution of `code/covenant/seal_escrow.sil` and the 81-byte `code/kaspa-seal` payload across two independent public Testnet-10 wRPC nodes (both `rusty-kaspa` v2.1.0). Full sanitized record: [`docs/tn10-live-2026-12-20.md`](docs/tn10-live-2026-12-20.md). Companion: `tn-master` Findings 205–207.
+
+- `seal_escrow.sil` (259-byte redeem script): 1-input/1-output `release` at the hardcoded `1000` sompi fee was rejected by both public nodes (`under the required amount of 200500 for compute mass 2005`). Adding a P2PK fee-sponsor input made `release` confirm on both nodes in `976 ms`. All 7 negative covenant checks were rejected cleanly.
+- Live consensus confirmation of the multi-input single-output satisfaction flaw: spending two equal 20 tKAS `SealEscrow` UTXOs in one transaction with `output[0]` paying buyer (`20 tKAS - 1000 sompi`) and `output[1]` paying 19.99 tKAS to a separate address was accepted by Testnet-10 consensus (`1,476 ms`), draining 99.95% of the second escrow with no fee sponsor.
+- Competing spend races (18 trials across two public nodes): strict first-seen mempool rule (no RBF) once a conflict propagates (`< 50 ms` on 2/6 delayed trials), while higher-fee spends won 10/10 head-to-head network races (6/6 at 2×, 4/4 at 10×).
+- Pruning boundary: measured window `135,193 s` (~37.55 h); pruning point kept its transaction body (`txs=1`), immediate parent returned header-only (`txs=0`), and the public REST indexer retained a 5-day-old transaction (HTTP 200).
+- Fee/mass boundaries: `kaspa-wasm` v2.1.0 overestimated compute mass by `147` grams (`1,852` vs live `1,705` on an 81-byte seal tx; `170,499` rejected, `170,500` accepted). A 50,000-byte payload was accepted; a 100,000-byte payload required `20,052,800` sompi for normalized transient mass `200,528`.
+
