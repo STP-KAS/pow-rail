@@ -192,3 +192,8 @@ We ran the first live Testnet-10 execution of `code/covenant/seal_escrow.sil` an
 - Re-ran `seal_escrow.sil` (`259 B` redeem script, fresh ephemeral keys) live on our local Windows 11 Pro Testnet-10 `kaspad v2.3.0` node (**A**).
 - Confirmed identical consensus behavior to `v2.1.0`: 1-in/1-out `1,000`-sompi fee trap rejected (`wasmMass 2,152`); sponsored 2-in/2-out `v0` release confirmed in `137 ms` (`wasmMass 3,748`); 2-in/2-out no-sponsor satisfaction exploit (`19.9 tKAS` diverted) accepted and confirmed in `266 ms` (`wasmMass 4,048`).
 - Full sanitized report: [`docs/tn10-v230-recheck-2026-12-20.md`](docs/tn10-v230-recheck-2026-12-20.md) (companion: `tn-master` Finding 223).
+
+
+## 2026-12-20, hardened `seal_escrow_hardened.sil` proved live on TN10 `v2.3.0`
+
+We added `code/covenant/seal_escrow_hardened.sil` (`264 B`, leaving `seal_escrow.sil` untouched for reproducibility) binding each escrow input to `tx.outputs[this.activeInputIndex]`. On a local synced TN10 `v2.3.0` node (Evidence A), normal sponsored release confirmed (`764 ms`), the 2-in/1-out satisfaction exploit was rejected on-chain (`script ran, but verification failed`), and an honest 2-in/2-out batch release of the same two live escrow UTXOs confirmed (`656 ms`). Full report: `docs/tn10-v230-hardened-escrow-2026-12-20.md`.

@@ -1,0 +1,43 @@
+pragma silverscript ^0.1.0;
+
+// Hardened KAS escrow bound to one document hash.
+//
+// Compiler pin: SilverScript v1.0.0.
+// Closes the 2-in/1-out cross-input satisfaction exploit present in
+// seal_escrow.sil (where every escrow input checked tx.outputs[0], allowing
+// two escrow inputs to share a single payout output while draining the second
+// escrow's value to an arbitrary second output).
+//
+// Fix: bind each escrow input strictly to its own output slot
+// tx.outputs[this.activeInputIndex]. This preserves:
+//   - single sponsored release (escrow at input 0 + fee sponsor at input 1
+//     -> payout at output 0 + sponsor change at output 1), AND
+//   - honest N-in/N-out batch release (escrows at inputs 0..N-1 + sponsor at
+//     input N -> payouts at outputs 0..N-1 + sponsor change at output N),
+// while making 2-in/1-out cross-input satisfaction impossible because input 1
+// enforces its own payout value and buyer/seller scriptPubKey on tx.outputs[1].
+
+contract SealEscrowHardened(byte[32] arbiter, pubkey buyer, pubkey seller, byte[32] document) {
+    entry release(pubkey pk, sig s) {
+        require(blake2b(byte[](pk)) == arbiter);
+        require(checkSig(s, pk));
+
+        // "pow-rail/seal" is 13 bytes. End indexes are exclusive.
+        require(OpTxPayloadLen() == 81);
+        require(OpTxPayloadSubstr(0, 13) == byte[]("pow-rail/seal"));
+        require(OpTxPayloadSubstr(13, 14) == byte[](0x01));
+        require(OpTxPayloadSubstr(17, 49) == byte[](document));
+
+        int idx = this.activeInputIndex;
+        int minerFee = 1000;
+        require(tx.inputs[idx].value > minerFee);
+        int amount = tx.inputs[idx].value - minerFee;
+        require(tx.outputs[idx].value == amount);
+
+        byte[36] buyerLock = new ScriptPubKeyP2PK(buyer);
+        byte[36] sellerLock = new ScriptPubKeyP2PK(seller);
+        bool sendsToBuyer = tx.outputs[idx].scriptPubKey == byte[](buyerLock);
+        bool sendsToSeller = tx.outputs[idx].scriptPubKey == byte[](sellerLock);
+        require(sendsToBuyer || sendsToSeller);
+    }
+}
