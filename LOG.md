@@ -186,3 +186,9 @@ We ran the first live Testnet-10 execution of `code/covenant/seal_escrow.sil` an
 - Pruning boundary: measured window `135,193 s` (~37.55 h); pruning point kept its transaction body (`txs=1`), immediate parent returned header-only (`txs=0`), and the public REST indexer retained a 5-day-old transaction (HTTP 200).
 - Fee/mass boundaries: `kaspa-wasm` v2.1.0 overestimated compute mass by `147` grams (`1,852` vs live `1,705` on an 81-byte seal tx; `170,499` rejected, `170,500` accepted). A 50,000-byte payload was accepted; a 100,000-byte payload required `20,052,800` sompi for normalized transient mass `200,528`.
 
+
+## 2026-12-20 — TN10 v2.3.0 live re-check of `seal_escrow.sil`
+
+- Re-ran `seal_escrow.sil` (`259 B` redeem script, fresh ephemeral keys) live on our local Windows 11 Pro Testnet-10 `kaspad v2.3.0` node (**A**).
+- Confirmed identical consensus behavior to `v2.1.0`: 1-in/1-out `1,000`-sompi fee trap rejected (`wasmMass 2,152`); sponsored 2-in/2-out `v0` release confirmed in `137 ms` (`wasmMass 3,748`); 2-in/2-out no-sponsor satisfaction exploit (`19.9 tKAS` diverted) accepted and confirmed in `266 ms` (`wasmMass 4,048`).
+- Full sanitized report: [`docs/tn10-v230-recheck-2026-12-20.md`](docs/tn10-v230-recheck-2026-12-20.md) (companion: `tn-master` Finding 223).
