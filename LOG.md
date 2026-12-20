@@ -197,3 +197,7 @@ We ran the first live Testnet-10 execution of `code/covenant/seal_escrow.sil` an
 ## 2026-12-20, hardened `seal_escrow_hardened.sil` proved live on TN10 `v2.3.0`
 
 We added `code/covenant/seal_escrow_hardened.sil` (`264 B`, leaving `seal_escrow.sil` untouched for reproducibility) binding each escrow input to `tx.outputs[this.activeInputIndex]`. On a local synced TN10 `v2.3.0` node (Evidence A), normal sponsored release confirmed (`764 ms`), the 2-in/1-out satisfaction exploit was rejected on-chain (`script ran, but verification failed`), and an honest 2-in/2-out batch release of the same two live escrow UTXOs confirmed (`656 ms`). Full report: `docs/tn10-v230-hardened-escrow-2026-12-20.md`.
+
+## 2026-12-20, `seal_escrow_hardened.sil` batch scaling (`N_max = 255`) & `KOC2` payload composability on TN10 `v2.3.0`
+
+We scaled `seal_escrow_hardened.sil` (`264 B`) live on TN10 `kaspad v2.3.0` (Evidence A) across `N = 5, 10, 20, 40` up to an exact live ceiling of `N_max = 255` escrows settled in one `tx.version = 1` tx (`nodeMass = 495,642`, `329 ms`, `nodeMass(N) = 1,707 + 1,937 * N`), with `N = 256` rejected by script verification and `N = 262` hitting `compute mass 509,201 > 500,000`. We also added `code/covenant/seal_escrow_koc2.sil` (`256 B`) and confirmed atomic settlement carrying `65,536 B` (`323 ms`) and `200,000 B` (`1,102 ms`) signed `KOC2` receipts with 100% `getBlocks` byte-for-byte, SHA-256, and Schnorr verification. Full report: `docs/tn10-v230-batch-scaling-koc2-2026-12-20.md`.

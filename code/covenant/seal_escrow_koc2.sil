@@ -1,0 +1,36 @@
+pragma silverscript ^0.1.0;
+
+// Composable hardened KAS escrow bound to a KOC2 v1 signed receipt payload.
+//
+// Compiler pin: SilverScript v1.0.0.
+// Same per-input tx.outputs[this.activeInputIndex] binding as
+// seal_escrow_hardened.sil, but inspects a KOC2 v1 payload header instead of
+// the fixed 81-byte pow-rail/seal envelope:
+//   - bytes 0..4   == "KOC2"
+//   - byte  4..5   == 0x01 (version 1)
+//   - bytes 18..50 == document (KOC2 bodySha256)
+//   - total length >= 146 bytes (supports 64 KB / 200 KB KOC2 receipts).
+
+contract SealEscrowKoc2(byte[32] arbiter, pubkey buyer, pubkey seller, byte[32] document) {
+    entry release(pubkey pk, sig s) {
+        require(blake2b(byte[](pk)) == arbiter);
+        require(checkSig(s, pk));
+
+        require(OpTxPayloadLen() >= 146);
+        require(OpTxPayloadSubstr(0, 4) == byte[]("KOC2"));
+        require(OpTxPayloadSubstr(4, 5) == byte[](0x01));
+        require(OpTxPayloadSubstr(18, 50) == byte[](document));
+
+        int idx = this.activeInputIndex;
+        int minerFee = 1000;
+        require(tx.inputs[idx].value > minerFee);
+        int amount = tx.inputs[idx].value - minerFee;
+        require(tx.outputs[idx].value == amount);
+
+        byte[36] buyerLock = new ScriptPubKeyP2PK(buyer);
+        byte[36] sellerLock = new ScriptPubKeyP2PK(seller);
+        bool sendsToBuyer = tx.outputs[idx].scriptPubKey == byte[](buyerLock);
+        bool sendsToSeller = tx.outputs[idx].scriptPubKey == byte[](sellerLock);
+        require(sendsToBuyer || sendsToSeller);
+    }
+}
