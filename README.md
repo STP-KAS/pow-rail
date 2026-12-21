@@ -57,6 +57,7 @@ The branch pages are the study, after the sentences the challenges showed were w
 | [Bot challenge](prompts/challenge-bot-build.md) | Closed after three rounds. |
 | [Conclusion](prompts/challenge-bot-build/conclusion.md) | What still stood, what was withdrawn, and what was left undone. |
 | [From here](FROM-HERE.md) | The short list a later pass can start from. Not a result. |
+| [Kaspa sequencing study (21 Dec 2026)](https://github.com/STP-KAS/tn-master/blob/main/docs/2026-12-21-kaspa-sequencing-study.md) | In STP-KAS/tn-master, run with Grok Bot. Brings together our native-lane seal results from here, our 20–21 Dec TN10 kaspad v2.3.0 runs and our STP-KAS/kaspa-odoo desk study, to separate what holds on L1 today from what is not yet shipped or not a fit. A study, not a live run. |
 
 ## Branches
 
