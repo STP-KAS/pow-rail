@@ -1,6 +1,6 @@
 # Not for sale
 
-This repository is a study. It reads public proof of work next to public engineering at SpaceX, Tesla, the companies around them, and, in one later page, Keyence. A note on a page is not a trial and not a result. It does not claim that any of those companies uses this.
+This repository is a study. It reads public proof of work next to public engineering at SpaceX, Tesla, the companies around them, and, on two later pages, Odoo and Keyence. A note on a page is not a trial and not a result. It does not claim that any of those companies uses this.
 
 The standing rule of the study is the solution, not the coin. A solution here is a hash of a file a verifier can already see, a payment both sides already want, or a timestamp beside a book the company already keeps. Miners make the blocks. Developers maintain the software. There is no vendor and no contract. Anyone may use the infrastructure. Nothing in this repository is for sale.
 
@@ -19,7 +19,7 @@ Checked 26 December 2026. The November front said rusty-kaspa v2.1.0 and a fundr
 | Node release | [rusty-kaspa v2.3.0](https://github.com/kaspanet/rusty-kaspa/releases/tag/v2.3.0), 16 December 2026, tag `2607c462`. The pin board is [kaspa-master-file](https://github.com/STP-KAS/kaspa-master-file). | The release is public. This pass did not rebuild the node. |
 | Compiler | [SilverScript v1.0.3](https://github.com/kaspanet/silverscript/releases/tag/v1.0.3), 19 December 2026. The release notes name [pull 269](https://github.com/kaspanet/silverscript/pull/269), "Remove zk support". The escrow in this repository was compiled with v1.0.0. That compile stays the pin for those bytes. | Public tag. |
 | Proof opcode | v2.3.0 deprecates `OpZkPrecompile` for new scripts and removes the ZK SDK. The November dollar page still talked about Groth16 and RISC Zero tags on v2.1.0. Do not design a new proof on that opcode. | Pin board, 26 December. |
-| Post-quantum rehearsal | Proposed, not on master. Ori Newman, [Kaspa's Roadmap to the PQAI era](https://someone235.medium.com/kaspas-roadmap-to-the-pqai-era-f8a2560c194e), 13 December 2026: hash-based signatures and QuHash in place of MuHash, aimed at the end of January 2027, subject to adoption. Our own cutover log says the desk nodes joined Testnet 14 on 25 December. That log is [tn-master](https://github.com/STP-KAS/tn-master). Testnet 14 is not mainnet and not DAGKnight. | Roadmap is his post. The cutover is our log. This pass sent nothing on Testnet 14. |
+| Post-quantum rehearsal | Proposed, not on master. Ori Newman, [Kaspa's Roadmap to the PQAI era](https://someone235.medium.com/kaspas-roadmap-to-the-pqai-era-f8a2560c194e), 13 December 2026: hash-based signatures and QuHash in place of MuHash, aimed at the end of January 2027, subject to adoption. The post was opened again the same day. Our own cutover log says the desk nodes joined Testnet 14 on 25 December. That log is [tn-master](https://github.com/STP-KAS/tn-master). Testnet 14 is not mainnet and not DAGKnight. | Roadmap is his post. The cutover is our log. The same day a hardened escrow was run on a node that reported `2.3.0-tn14.1`. The log is [the Testnet 14 note](docs/tn14-hardened-escrow-2026-12-26.md). Those inputs were still Schnorr. |
 | Dollar draft | Still a draft. The live homepage describes "a stablecoin issued against KAS, settled on the Kaspa base layer, and funded by the people who use the network." On 25 December the project account said the community had funded it. Thread figures of about 5.0 million KAS are posts, not a balance this desk read. There is still no KSD in v2.3.0. | Homepage fetched 26 December. The balance was not counted here. |
 | Portfolio | A further reading on [PORTFOLIO.md](PORTFOLIO.md). Not Kaspa Dollar's product. Not built here. No freeze key. | C. A question, not a coin. |
 
@@ -31,7 +31,7 @@ The closed rounds stay closed. They do not get a fourth challenge. Ask and Bot d
 
 **Why.** A company can be ordered. A bank, a cloud, an app store, or a direct-sales desk can cut a vendor off, because those switches have an office. KAS has no issuer who mints it or freezes coins that never entered a script. That is the property under test.
 
-**How.** The seal is 81 bytes. Version 1 is the hash the node commits to. KIP-21, Active, commits accepted transactions by subnetwork. The native subnetwork is enough until a prover follows a lane. The example payment is [`seal_escrow.sil`](code/covenant/seal_escrow.sil). It trusts an arbiter, checks one output, and names 1000 sompi. On 20 December a live Testnet-10 node rejected that 1000 sompi release: the node asked for 200,500 sompi at compute mass 2,005. The same day a 2-input/1-output spend drained a second escrow that shared the script. [`seal_escrow_hardened.sil`](code/covenant/seal_escrow_hardened.sil) binds each input to its own output. On v2.3.0 the drain was rejected and an honest 2-in/2-out batch confirmed. Those logs are [the live note](docs/tn10-live-2026-12-20.md) and [the hardened note](docs/tn10-v230-hardened-escrow-2026-12-20.md). They are Testnet-10. They are not a vehicle, a ship, or a factory.
+**How.** The seal is 81 bytes. Version 1 is the hash the node commits to. KIP-21, Active, commits accepted transactions by subnetwork. The native subnetwork is enough until a prover follows a lane. The example payment is [`seal_escrow.sil`](code/covenant/seal_escrow.sil). It trusts an arbiter, checks one output, and names 1000 sompi. On 20 December a live Testnet-10 node rejected that 1000 sompi release: the node asked for 200,500 sompi at compute mass 2,005. The same day a 2-input/1-output spend drained a second escrow that shared the script. [`seal_escrow_hardened.sil`](code/covenant/seal_escrow_hardened.sil) binds each input to its own output. On v2.3.0 the drain was rejected and an honest 2-in/2-out batch confirmed. Those logs are [the live note](docs/tn10-live-2026-12-20.md) and [the hardened note](docs/tn10-v230-hardened-escrow-2026-12-20.md). They are Testnet-10. On 26 December the hardened script was run again on Testnet 14. The sponsored release confirmed, the drain shape was rejected after the script ran, and an honest batch confirmed. Masses and times are in [the Testnet 14 note](docs/tn14-hardened-escrow-2026-12-26.md). They are not the Testnet 10 numbers. They are not a vehicle, a ship, a factory, or a database.
 
 **Conclusion.** Interesting as a clock and as a KAS lock. Dull as a control system. It does not keep a launch license, a Starlink cell, a vehicle command, a contactor, a training run, a sensor reading, or a medical file.
 
@@ -51,7 +51,7 @@ The closed rounds stay closed. They do not get a fourth challenge. Ask and Bot d
 
 **Why.** One collateral is one price. A portfolio is the attempt to keep the no-freeze property and not depend on a single vault. It is not USDT and not USDC. Those have an issuer.
 
-**How.** Not built. Not tested on Testnet 14 in this pass. A builder who wants it needs published scripts, a price source that is not a company key, and an exit into bank money that this repository does not provide.
+**How.** Not built. The Testnet 14 log is an escrow, not this portfolio. A builder who wants the portfolio needs published scripts, a price source that is not a company key, and an exit into bank money that this repository does not provide.
 
 **Conclusion.** The portfolio is a study question. Treating it as a product would repeat the error the closed rounds already removed.
 
@@ -96,11 +96,12 @@ From [tn-master standing rules](https://github.com/STP-KAS/tn-master/blob/main/d
 | Dojo, training, on-site compute | [branches/14-compute.md](branches/14-compute.md) |
 | Neuralink and The Boring Company | [branches/15-adjacent.md](branches/15-adjacent.md) |
 | Keyence | [branches/16-keyence.md](branches/16-keyence.md) |
+| Odoo | [branches/17-odoo.md](branches/17-odoo.md) |
 
-The fifteen November pages keep their company readings. A banner on each one points here. Keyence is the 26 December page, written to the same standard.
+The fifteen November pages keep their company readings. A banner on each one points here. Keyence and Odoo are the 26 December pages, written to the same standard.
 
 [Bytes](code/BYTES.md). [Rail](RAILS.md). [Dollar](DOLLAR.md). [Portfolio](PORTFOLIO.md). [Space watts](WATTS.md). [Node](NODE.md). [Companies](GITHUBS.md). [Map](prompts/MAP.md). [Path](LOG.md). [Grok Bot](GROKBOT.md).
 
-**Pass dates.** 5 November 2026 for the pins and the closed rounds. 6 November 2026 for the first Kaspa Dollar reading. 11 November 2026 for the space-watts post. 20 December 2026 for the Testnet-10 execution logs. 26 December 2026 for this front, the rail page, the portfolio, and Keyence. All of them go stale. Check the link before repeating a status word.
+**Pass dates.** 5 November 2026 for the pins and the closed rounds. 6 November 2026 for the first Kaspa Dollar reading. 11 November 2026 for the space-watts post. 20 December 2026 for the Testnet-10 execution logs. 26 December 2026 for this front, the rail page, the portfolio, Keyence, Odoo, and the Testnet 14 escrow log. All of them go stale. Check the link before repeating a status word.
 
 [Experimental. Not advice.](DISCLAIMER.md)

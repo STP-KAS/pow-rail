@@ -48,3 +48,7 @@ cargo run -p silverscript-lang --bin silverc -- \
 ```
 
 The encoder that builds the 81 payload bytes is [`../kaspa-seal`](../kaspa-seal). The reasoning is in [`../BYTES.md`](../BYTES.md).
+
+## Later execution
+
+The sections above describe `seal_escrow.sil`, which still checks `tx.outputs[0]` only. The sentence "Release has no execution test" is that file's compile note. [`seal_escrow_hardened.sil`](seal_escrow_hardened.sil) binds input `i` to output `i`. Testnet 10 is [the 20 December log](../../docs/tn10-v230-hardened-escrow-2026-12-20.md). Testnet 14 is [the 26 December log](../../docs/tn14-hardened-escrow-2026-12-26.md). Both used the v1.0.0 compiler pin. Neither is a mainnet inclusion.

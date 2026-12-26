@@ -16,6 +16,20 @@ What was not done: no Testnet 14 transaction. The dollar donation address was no
 
 The front, the rail page, the dollar status, the portfolio question, the Keyence branch, and the Copilot prompt are this pass. The fifteen company pages keep their November readings, with a banner pointing at the new front.
 
+## 2026-12-26, Odoo on this rail, and a Testnet 14 escrow
+
+The author asked to merge the Odoo reading into this repository. Keyence was already [branches/16-keyence.md](branches/16-keyence.md). Odoo is now [branches/17-odoo.md](branches/17-odoo.md). kaspa-odoo, the play pack, and `STP-STUDY.md` on the Odoo fork point here. The Python tree was not patched. tn-master and the pin board were not edited.
+
+The same request asked for a self-audit and for the written code to be simulated and run on Testnet 14. Opened again that day: the Odoo about page, the Keyence profile, the Keyence company page, the Keyence stock information page, the rusty-kaspa v2.3.0 release, the SilverScript v1.0.3 release, and Ori Newman's PQAI post. The about-page counts held. The profile states the Prime listing and does not print code 6861. That code is on the stock page, as of 20 March 2026. The company page still states an operating margin of 51.0 percent for the year to March 2026. No revenue figure was added. The PQAI post is Ori Newman's, on `someone235.medium.com`, 13 December 2026. The OCA posts and the Kaspa Dollar homepage were not opened again in this recheck.
+
+`kaspa-seal` was tested offline: 17 passed, 0 failed. The SilverScript debugger in the v1.0.0 checkout builds its sample transaction with an empty payload, so it was not the execution of the 81-byte seal. The execution is the node.
+
+The node was already running. It reported `2.3.0-tn14.1`, Testnet 14, synced, UTXO index on. This pass did not rebuild it and did not stop it. The compiler was `silverc` at tag v1.0.0, commit `3ed9733`. The artifact string was `0.1.0`. The redeem script was 264 bytes. The dispatch tag was `fd3b77fc`.
+
+Two submits with the compute budget not on the wire were rejected at limit 9999, once at 100000 script units and once at 100891. Those are not covenant verdicts. With compute budget 20 on version 1, the node then did three things. A sponsored release of one escrow was accepted at SDK mass 5132 in 6 ms, and the buyer output was visible in 620 ms, at virtual DAA score 1260385 at the start of that attempt. A drain shape was rejected in 4 ms because the script ran and verification failed, at SDK mass 7969, virtual DAA score 1265943. An honest batch of the same two coins was accepted at SDK mass 7969 in 1 ms, and the seller output was visible in 306 ms, virtual DAA score 1265947 after. An earlier drain submit the same day was a mempool double-spend and is not a script result. The log is [docs/tn14-hardened-escrow-2026-12-26.md](docs/tn14-hardened-escrow-2026-12-26.md). The Testnet 10 masses stay in the Testnet 10 log. The portfolio was not run. The dollar balance was not read.
+
+The review surface is still Grok Bot. The prompt in `GROKBOT.md` now names the Odoo page and the Testnet 14 log. The findings form was left blank.
+
 ## 2026-12-26, the review surface
 
 The author corrected the review prompt. It is for Grok Bot. The earlier line in this log that says Copilot is the misread. `GROKBOT.md` is the prompt and the findings form. The closed Ask and Bot rounds stay closed. Bot writes the new finding in `GROKBOT.md` and does not append to `prompts/bot.md`.

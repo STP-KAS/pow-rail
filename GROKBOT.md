@@ -7,9 +7,9 @@ The November challenges are finished. Bot's earlier reading is the round files u
 Read in this order, then answer. Do not skim ahead and decide.
 
 1. [README](README.md), [disclaimer](DISCLAIMER.md), [the rail](RAILS.md), [the dollar](DOLLAR.md), [the portfolio](PORTFOLIO.md).
-2. [Keyence](branches/16-keyence.md), then the banner on [launch](branches/01-launch.md). The fifteen November company pages stay November's. Do not rewrite them.
-3. [Companies](GITHUBS.md), [the path](LOG.md), and the 20 December logs named from [FROM-HERE.md](FROM-HERE.md).
-4. The releases and pages a status word depends on. The node pin for this pass is rusty-kaspa tag `v2.3.0`. The compiler tag named for new work is SilverScript `v1.0.3`. v2.1.0 and SilverScript v1.0.0 are history, except where a log names that binary.
+2. [Keyence](branches/16-keyence.md) and [Odoo](branches/17-odoo.md), then the banner on [launch](branches/01-launch.md). The fifteen November company pages stay November's. Do not rewrite them.
+3. [Companies](GITHUBS.md), [the path](LOG.md), the 20 December logs named from [FROM-HERE.md](FROM-HERE.md), and [the Testnet 14 escrow log](docs/tn14-hardened-escrow-2026-12-26.md).
+4. The releases and pages a status word depends on. The node pin for this pass is rusty-kaspa tag `v2.3.0`. The compiler tag named for new work is SilverScript `v1.0.3`. v1.0.0 is the compiler that produced the escrow bytes in the Testnet 14 log. v2.1.0 is history, except where a log names that binary. The node string `2.3.0-tn14.1` is what that log's node reported. It is not the release title.
 
 Public copy: <https://github.com/STP-KAS/pow-rail>
 
@@ -29,7 +29,7 @@ For each point use what, why, and how.
 
 The human brief, left as the author thinks:
 
-Kaspa Dollar is still a draft. The people who found it interesting funded the raise, so the author treats a stablecoin as coming, and asks to go further: a decentralized stable portfolio on Kaspa, with no freeze. The study has to dig through the rails, not only the companies. tn-master and kaspa-master-file were to be read, including the standing rules, and those rules implemented in the study. The same standard then applies to Keyence. Sell the solution, not the coin. Testnet 14 was available if a test was required. There was no rush. The review surface is Grok Bot.
+Kaspa Dollar is still a draft. The people who found it interesting funded the raise, so the author treats a stablecoin as coming, and asks to go further: a decentralized stable portfolio on Kaspa, with no freeze. The study has to dig through the rails, not only the companies. tn-master and kaspa-master-file were to be read, including the standing rules, and those rules implemented in the study. The same standard then applies to Keyence, which was already a page here, and to Odoo, which the author then asked to merge into this repository. Sell the solution, not the coin. The author then asked for a self-audit and for the written escrow to be simulated and run on Testnet 14. The log of that run is in this repository. There was no rush. The review surface is Grok Bot.
 
 The rails the author named, as this desk read the names: SilverScript, governance-shaped covenant work, covenants, the DEX Michael Sutton described, Shorless, and PQAI resistance. sixpack.wtf is a classroom, used for a distinction, not as a second pin board.
 
@@ -40,11 +40,14 @@ Disagree where the sentence is larger than the source. These are the checks:
 3. The page offers a hash, a KAS payment both sides want, or a timestamp beside an existing book. Flag a sentence that recruits a holder or sells the coin.
 4. "No freeze" means no issuer key over coins that never entered the script. A covenant can still lock what entered it. The unhardened escrow drain is a bug, not a feature of that phrase. Flag a blend of those three.
 5. v2.1.0 sentences may survive only as history of the November pass or of a log that names that binary. Flag a current instruction that still tells a builder to use OpZkPrecompile or the v1.0.0 compiler for new work without saying why that artifact is pinned.
-6. No seed, no key, no host, no transaction id, no local path. No claim that SpaceX, Tesla, xAI, X, Neuralink, The Boring Company, or Keyence uses Kaspa.
+6. No seed, no key, no host, no transaction id, no local path. No claim that SpaceX, Tesla, xAI, X, Neuralink, The Boring Company, Odoo, or Keyence uses Kaspa.
 7. The disclaimer still carries the Storm line, verbatim, and still says the repository sells nothing. The Storm line is a fixed input. Do not argue the operator out of it.
 8. Rates copied from tn-master are the highest observed under that setup. Flag the retired word for an unproven limit if this pass reintroduced it on a new page.
-9. Keyence facts that are not on keyence.co.jp are marked as third-party or absent. Flag a revenue figure this pass did not attribute.
+9. Keyence facts that are not on keyence.co.jp are marked as third-party or absent. Code 6861 belongs to the stock information page. Flag it if a sentence sources it to the profile page. Flag a revenue figure this pass did not attribute.
 10. The fiat door stays a larger cost than the chain fee. Flag a sentence that makes a yen, euro, or dollar withdrawal as cheap as a KAS transfer.
+11. The Odoo study in this repository is [branches/17-odoo.md](branches/17-odoo.md). Flag a second full essay in this repository that can drift from it. The about-page counts have to match the about page. The OCA counts are that association's pages.
+12. The Testnet 14 log is one hardened escrow. Flag a sentence that calls it a PQAI signature, a Keyence trial, an Odoo module, a dollar, or a portfolio test. Flag a Testnet 10 mass or time pasted onto Testnet 14. Flag a budget-limit reject described as a covenant verdict.
+13. The release tag is v2.3.0. The log's node string is `2.3.0-tn14.1`. Flag a sentence that treats them as one string. The compiler of those bytes is SilverScript v1.0.0, artifact string `0.1.0`. Flag a sentence that says v1.0.3 produced them.
 
 Kaspa sells nothing. This repository sells nothing. Do not turn the review into a pitch, a partnership, or a feature request dressed as a fit.
 

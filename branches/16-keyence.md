@@ -13,7 +13,7 @@ Pass date: 26 December 2026. Primary pages opened that day: [company](https://ww
 | Name | 株式会社キーエンス, Keyence Corporation | [Profile](https://www.keyence.co.jp/company/profile.jsp) |
 | Founded | 27 May 1974 | Profile |
 | President | 中野 鉄也 | Profile |
-| Listing | Tokyo Stock Exchange, Prime, code 6861 | Profile |
+| Listing | Tokyo Stock Exchange, Prime. Code 6861 is on the stock information page, as of 20 March 2026. The profile page states the Prime listing and does not print the code. | [Profile](https://www.keyence.co.jp/company/profile.jsp), [stock information](https://www.keyence.co.jp/investor/en/stock/info.jsp) |
 | Capital | 30,637,540,000 yen | Profile |
 | People | 12,784 consolidated, as of the March 2026 period | Profile |
 | Offices named | Head office and laboratory, Higashinakajima, Higashiyodogawa, Osaka. Tokyo laboratory, Odaiba. | Profile |
@@ -39,7 +39,7 @@ The same three solutions as the other branches. Each one assumes the file or the
 
 **A payment both sides already want in KAS.** Two parties who want KAS can settle a spare-parts invoice without an acquirer. The fee is the mass rate. A supplier who wants yen is not served by that sentence. The fiat door is larger than the chain fee. This desk has not built the yen pool.
 
-**A timestamp beside a book the company already keeps.** Keyence does not publish an ERP in this study. A customer who already runs one, Odoo or another, can anchor a journal hash the way the Odoo study describes. The anchor proves the bytes existed. It does not make the measurement true, and it does not replace the instrument.
+**A timestamp beside a book the company already keeps.** Keyence does not publish an ERP in this study. A customer who already runs one, Odoo or another, can anchor a journal hash the way the [Odoo page](17-odoo.md) describes. The anchor proves the bytes existed. It does not make the measurement true, and it does not replace the instrument.
 
 The dollar draft, if it ever exists as a coin, would change only the unit of that invoice, between holders of the unit, with no company freeze key. The [portfolio](../PORTFOLIO.md) question is the same invoice with more than one unit. Neither is a Keyence payment module. Neither flies a sensor.
 
@@ -47,12 +47,12 @@ The dollar draft, if it ever exists as a coin, would change only the unit of tha
 
 | Rail | Use beside this company | State |
 | --- | --- | --- |
-| 81-byte seal, native lane | Hash of a calibration or lot file | Built in this repository. Live Testnet-10 execution is the 20 December log. Not run against a Keyence file. |
-| Hardened escrow | Arbiter, document hash, one output per input | Testnet-10, v2.3.0, 20 December. An arbiter is a person. A person can be ordered to sign or to refuse. |
+| 81-byte seal, native lane | Hash of a calibration or lot file | Built in this repository. Live Testnet-10 execution is the 20 December log. The 26 December Testnet 14 log hashes a sentence, not a Keyence file. |
+| Hardened escrow | Arbiter, document hash, one output per input | Testnet-10, v2.3.0, 20 December, and Testnet 14 on 26 December. The later log is [the escrow note](../docs/tn14-hardened-escrow-2026-12-26.md). An arbiter is a person. A person can be ordered to sign or to refuse. |
 | KCC-20 | A batch token, if a business wants a transferable lot record | Final as a layout. Not a dollar. Not tested here against a Keyence lot. |
 | Argent DEX | A swap of two covenant assets | Example code. No tag. Not a parts catalog. |
 | Shorless | A hash-based wallet for KAS | Announced 7 December 2026. Not an integrator for a PLC. |
-| PQAI / Testnet 14 | Later signature schemes | Proposed. This pass sent nothing there. |
+| PQAI / Testnet 14 | Later signature schemes | Proposed. The escrow log on that network still used Schnorr. It was not a Keyence file and not a SPHINCS+ spend. |
 | Kaspa Dollar | A draft unit with no issuer freeze | Design and a reported fundraiser. Not a coin in v2.3.0. |
 | Portfolio | This desk's further question | Not built. |
 | DAGKnight, vProgs | Faster ordering, proved programs | Not in the v2.3.0 release. |
