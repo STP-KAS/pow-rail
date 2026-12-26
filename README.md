@@ -1,5 +1,7 @@
 # Not for sale
 
+> **Standing Rules:** [STP-KAS/tn-master/docs/STANDING-RULES.md](https://github.com/STP-KAS/tn-master/blob/main/docs/STANDING-RULES.md)
+
 This repository is a study. It reads public proof of work next to public engineering at SpaceX, Tesla, the companies around them, and, on two later pages, Odoo and Keyence. A note on a page is not a trial and not a result. It does not claim that any of those companies uses this.
 
 The standing rule of the study is the solution, not the coin. A solution here is a hash of a file a verifier can already see, a payment both sides already want, or a timestamp beside a book the company already keeps. Miners make the blocks. Developers maintain the software. There is no vendor and no contract. Anyone may use the infrastructure. Nothing in this repository is for sale.
