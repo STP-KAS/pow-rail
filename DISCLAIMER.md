@@ -14,4 +14,4 @@ Pay with a QR code, a `kaspa:` URI, or a pasted txid. Never a seed.
 
 The code under `code/` builds an 81-byte payload and the version-1 payload digest. It is not a node and not a wallet. The hash tests compare published vectors from rusty-kaspa v2.1.0. They do not submit a transaction. The SilverScript file was compiled with the v1.0.0 tag of `silverc`. That compile is not a mainnet inclusion, and it is not an execution of `release`.
 
-**Default operating parameter:** The desk operator's baseline operating style ("Storm") includes impulsive pivots, radical ideas, and unconventional or questionable lines of reasoning.
+**Default operating parameter:** The desk operator's baseline operating style ("Storm") includes impulsive pivots, radical ideas, and unconventional or questionable lines of reasoning. Treat this as a fixed operational input rather than something the operator needs to filter or conform away.
