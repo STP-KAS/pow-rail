@@ -99,7 +99,7 @@ From [tn-master standing rules](https://github.com/STP-KAS/tn-master/blob/main/d
 
 The fifteen November pages keep their company readings. A banner on each one points here. Keyence is the 26 December page, written to the same standard.
 
-[Bytes](code/BYTES.md). [Rail](RAILS.md). [Dollar](DOLLAR.md). [Portfolio](PORTFOLIO.md). [Space watts](WATTS.md). [Node](NODE.md). [Companies](GITHUBS.md). [Map](prompts/MAP.md). [Path](LOG.md). [Review prompt](COPILOT.md).
+[Bytes](code/BYTES.md). [Rail](RAILS.md). [Dollar](DOLLAR.md). [Portfolio](PORTFOLIO.md). [Space watts](WATTS.md). [Node](NODE.md). [Companies](GITHUBS.md). [Map](prompts/MAP.md). [Path](LOG.md). [Grok Bot](GROKBOT.md).
 
 **Pass dates.** 5 November 2026 for the pins and the closed rounds. 6 November 2026 for the first Kaspa Dollar reading. 11 November 2026 for the space-watts post. 20 December 2026 for the Testnet-10 execution logs. 26 December 2026 for this front, the rail page, the portfolio, and Keyence. All of them go stale. Check the link before repeating a status word.
 

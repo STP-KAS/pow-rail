@@ -16,6 +16,10 @@ What was not done: no Testnet 14 transaction. The dollar donation address was no
 
 The front, the rail page, the dollar status, the portfolio question, the Keyence branch, and the Copilot prompt are this pass. The fifteen company pages keep their November readings, with a banner pointing at the new front.
 
+## 2026-12-26, the review surface
+
+The author corrected the review prompt. It is for Grok Bot. The earlier line in this log that says Copilot is the misread. `GROKBOT.md` is the prompt and the findings form. The closed Ask and Bot rounds stay closed. Bot writes the new finding in `GROKBOT.md` and does not append to `prompts/bot.md`.
+
 ## 2026-11-05, start
 
 The author asked for a fit audit. Public proof of work, read as Kaspa, set next to SpaceX, Tesla, and the companies around them. Not a sale. The author sells nothing and the network sells nothing. The goal named was decentralization and Nakamoto consensus.
