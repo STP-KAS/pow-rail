@@ -1,5 +1,8 @@
 # Supply chain, service, and battery records
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 Tesla and SpaceX buy cells, metals, chips, and parts, and they service machines for years. European battery rules and similar regimes ask for a record that follows a battery through service, resale, and recycling. The public code does not implement that passport. The operational question is who can delete it, and who can counterfeit a serial number in the only database that matters.
 
 ## 1. Exposure

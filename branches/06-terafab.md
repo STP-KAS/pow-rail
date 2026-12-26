@@ -1,5 +1,8 @@
 # Terafab
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 Terafab is the chip fab project described in 2026 as a build by SpaceX and Tesla, with xAI in the same story. Public reporting, not linked on this page, names Intel as a process partner, a Grimes County first phase on the order of $16.8 billion, and a 2028 volume-production aspiration with wide error bars. This page does not treat those figures as verified. Musk has said the companies will build and run the fab. There is no Terafab GitHub.
 
 A fab's real system of record is a manufacturing execution system inside the building. Process recipes, yields, and tool logs are export-controlled or commercially secret. They do not go on a public chain.

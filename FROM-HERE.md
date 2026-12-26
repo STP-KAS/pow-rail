@@ -1,5 +1,11 @@
 # From here
 
+**26 December 2026.** The sentences below are the closed rounds. They are not repealed. Two of them were overtaken by the 20 December logs, and the front of the study moved.
+
+The line "there is no execution test of `release`" was true when the rounds closed. [docs/tn10-live-2026-12-20.md](docs/tn10-live-2026-12-20.md) then ran the release, confirmed the 2-input/1-output drain, and recorded the mass-rate rejection of the hardcoded 1,000 sompi. [docs/tn10-v230-hardened-escrow-2026-12-20.md](docs/tn10-v230-hardened-escrow-2026-12-20.md) ran `seal_escrow_hardened.sil` on v2.3.0: the drain was rejected, and an honest 2-in/2-out batch confirmed. The timeout is still absent. The arbiter is still a key that can leave the coins which entered the script locked.
+
+The node pin for new work is v2.3.0. The pruning sentences that name v2.1.0 constants describe that release. The dollar fundraiser is reported funded and the unit is still a draft. The portfolio question is [PORTFOLIO.md](PORTFOLIO.md). The rail map is [RAILS.md](RAILS.md). Keyence is [branches/16-keyence.md](branches/16-keyence.md).
+
 If work on this study continues, it continues from the sentences below. If it does not, this page is only a short reading of the closed rounds. It is not a result. It does not claim that a company uses any of this, and it does not claim that a fit was tried.
 
 The long record is the [Bot-Build conclusion](prompts/challenge-bot-build/conclusion.md). The branch pages remain the study. This page does not replace either of them.

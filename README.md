@@ -1,63 +1,80 @@
 # Not for sale
 
-This repository is a study. It is a reading of proof of work next to public engineering at SpaceX, Tesla, and the companies around them. It does not claim that any of those companies uses this. A note on a page is not a trial and not a result.
+This repository is a study. It reads public proof of work next to public engineering at SpaceX, Tesla, the companies around them, and, in one later page, Keyence. A note on a page is not a trial and not a result. It does not claim that any of those companies uses this.
 
-Proof of work is a product. Miners make the blocks. Developers maintain the software. There is no vendor and no contract. Anyone may use the infrastructure. Nothing in this repository is for sale. A person or a company decides whether that use has value. The pages below are notes on tools that can be sequenced, each for its own reason.
+The standing rule of the study is the solution, not the coin. A solution here is a hash of a file a verifier can already see, a payment both sides already want, or a timestamp beside a book the company already keeps. Miners make the blocks. Developers maintain the software. There is no vendor and no contract. Anyone may use the infrastructure. Nothing in this repository is for sale.
 
 It cannot phone a Kaspa office and have the chain switched off. There is no such office.
 
-The companies stay under the laws of the places they operate. A license, a sanction, an export rule, or an order served on the company still binds them. The study looks at a hash, a covenant, and a KAS payment, and it writes down where those do not move a license, a beam, or a vehicle. The long record is the [conclusion](prompts/challenge-bot-build/conclusion.md). The short list a later pass would start from, if there is a later pass, is [From here](FROM-HERE.md). Neither page is a claim.
+The companies stay under the laws of the places they operate. A license, a sanction, an export rule, or an order served on the company still binds them. The study looks at a hash, a covenant, and a KAS payment, and it writes down where those leave a license, a beam, a sensor, and a vehicle where they already are. The long record of the closed rounds is the [conclusion](prompts/challenge-bot-build/conclusion.md). The short list those rounds left standing is [From here](FROM-HERE.md). The 20 December logs are the execution record. The 26 December pages are this pass.
 
 Go fuck yourself. That is for anyone who thinks this chain is a door they can shut by phone. The words are from 29 November 2023. [WIRED](https://www.wired.com/story/elon-musk-x-advertisers-interview/). [The Verge](https://www.theverge.com/2023/11/29/23981928/elon-musk-ad-boycott-go-fuck-yourself-destroy-x).
 
-The two parts below are a briefing, not a verdict. Ask and Bot were useful where they made a sentence smaller. They did not sign the dollar reading. That reading is from the published design, opened on 6 November 2026.
+## What this pass changed
 
-The driver is Nakamoto consensus. Miners order the blocks. No office can phone the chain off. The author called that cyberpunk, in that plain sense. A dollar unit is interesting only when it has the same property: no company key that can freeze it after it has moved. Writing the branches as if the coin already pays would repeat an error the rounds already removed. Each branch says what the draft would change in the payment. The machine that page already refused stays refused.
+Checked 26 December 2026. The November front said rusty-kaspa v2.1.0 and a fundraiser a little over 10 percent full. Both sentences are history.
 
-## What still holds from the closed rounds
+| What moved | Where it stands on this date | Label |
+| --- | --- | --- |
+| Node release | [rusty-kaspa v2.3.0](https://github.com/kaspanet/rusty-kaspa/releases/tag/v2.3.0), 16 December 2026, tag `2607c462`. The pin board is [kaspa-master-file](https://github.com/STP-KAS/kaspa-master-file). | The release is public. This pass did not rebuild the node. |
+| Compiler | [SilverScript v1.0.3](https://github.com/kaspanet/silverscript/releases/tag/v1.0.3), 19 December 2026. The release notes name [pull 269](https://github.com/kaspanet/silverscript/pull/269), "Remove zk support". The escrow in this repository was compiled with v1.0.0. That compile stays the pin for those bytes. | Public tag. |
+| Proof opcode | v2.3.0 deprecates `OpZkPrecompile` for new scripts and removes the ZK SDK. The November dollar page still talked about Groth16 and RISC Zero tags on v2.1.0. Do not design a new proof on that opcode. | Pin board, 26 December. |
+| Post-quantum rehearsal | Proposed, not on master. Ori Newman, [Kaspa's Roadmap to the PQAI era](https://someone235.medium.com/kaspas-roadmap-to-the-pqai-era-f8a2560c194e), 13 December 2026: hash-based signatures and QuHash in place of MuHash, aimed at the end of January 2027, subject to adoption. Our own cutover log says the desk nodes joined Testnet 14 on 25 December. That log is [tn-master](https://github.com/STP-KAS/tn-master). Testnet 14 is not mainnet and not DAGKnight. | Roadmap is his post. The cutover is our log. This pass sent nothing on Testnet 14. |
+| Dollar draft | Still a draft. The live homepage describes "a stablecoin issued against KAS, settled on the Kaspa base layer, and funded by the people who use the network." On 25 December the project account said the community had funded it. Thread figures of about 5.0 million KAS are posts, not a balance this desk read. There is still no KSD in v2.3.0. | Homepage fetched 26 December. The balance was not counted here. |
+| Portfolio | A further reading on [PORTFOLIO.md](PORTFOLIO.md). Not Kaspa Dollar's product. Not built here. No freeze key. | C. A question, not a coin. |
 
-What holds is narrow. An 81-byte seal of a file a verifier can already see. The native lane already orders it. A default node can show the transaction inside the pruning window, and not, by that call, after it. The relay fee is 100 sompi per gram. The only covenant in this repository trusts an arbiter, checks one output, and can leave the coins that entered it frozen. A pool can delay a transaction. That delay is not the chain stopping. There is no office that can switch the chain off.
+The closed rounds stay closed. They do not get a fourth challenge. Ask and Bot did not sign the dollar reading.
 
-What does not hold is the wider wording those rounds took off the pages. "Any node, later." A flat fee of 100_000 sompi. A user lane for a program with no prover. A timeout the example script does not have. An image hash this study has not shown that an owner is given. A testnet refusal read as the node rejecting the seal. The list, with the pins, is [From here](FROM-HERE.md). The long record is the [conclusion](prompts/challenge-bot-build/conclusion.md).
+## Part 1. A clock and a KAS lock
 
-## Part 1. No stablecoin
+**What.** A public clock and a KAS lock, set next to the companies. The branch pages are that reading. The matches that survived are a hash of a file already fit to publish, and a KAS payment where both sides want KAS.
 
-**What.** A public clock and a KAS lock, set next to the companies under the SpaceX and Tesla umbrella. The fifteen branch pages are that reading. The interesting matches are a hash of a file that is already fit to publish, and a KAS payment where both sides want KAS. Launch notes, a supplier pack, a charge receipt, a battery extract, a public status. Each page also says where the match stops.
+**Why.** A company can be ordered. A bank, a cloud, an app store, or a direct-sales desk can cut a vendor off, because those switches have an office. KAS has no issuer who mints it or freezes coins that never entered a script. That is the property under test.
 
-**Why.** A company can be ordered. A bank, a cloud, or an app store can cut it off, because those switches have an office. The coin in this part has no issuer who mints it or freezes the coins that never entered a script. That is the property under test. It is not a claim that the company keeps operating, and it is not a claim that the company uses any of this.
+**How.** The seal is 81 bytes. Version 1 is the hash the node commits to. KIP-21, Active, commits accepted transactions by subnetwork. The native subnetwork is enough until a prover follows a lane. The example payment is [`seal_escrow.sil`](code/covenant/seal_escrow.sil). It trusts an arbiter, checks one output, and names 1000 sompi. On 20 December a live Testnet-10 node rejected that 1000 sompi release: the node asked for 200,500 sompi at compute mass 2,005. The same day a 2-input/1-output spend drained a second escrow that shared the script. [`seal_escrow_hardened.sil`](code/covenant/seal_escrow_hardened.sil) binds each input to its own output. On v2.3.0 the drain was rejected and an honest 2-in/2-out batch confirmed. Those logs are [the live note](docs/tn10-live-2026-12-20.md) and [the hardened note](docs/tn10-v230-hardened-escrow-2026-12-20.md). They are Testnet-10. They are not a vehicle, a ship, or a factory.
 
-**How.** The seal is 81 bytes. Version 1 is the hash the node commits to. KIP-21, marked Active on the rail page, commits accepted transactions by subnetwork. The native subnetwork is enough until a prover follows a lane. The example payment is `seal_escrow.sil`: an arbiter signature, a document hash, and an amount taken from that input alone. The script names 1000 sompi. The relay rule is a mass rate, not that number. A default node shows the transaction while the block is still at or after its pruning point, 108_000 seconds in rusty-kaspa v2.1.0. After that, a kept copy or a node that kept history. The file is not in the 81 bytes.
+**Conclusion.** Interesting as a clock and as a KAS lock. Dull as a control system. It does not keep a launch license, a Starlink cell, a vehicle command, a contactor, a training run, a sensor reading, or a medical file.
 
-**Conclusion.** This part is interesting as a clock and as a KAS lock, and dull as a control system. It does not keep a launch license, a Starlink cell, a vehicle command, a contactor, a training run, or a medical file. Those stay on their own machines. The branch pages are the map of that line, company by company. Nothing in them was tried on a vehicle, a ship, or a factory.
+## Part 2. A dollar design, funded, not a coin
 
-## Part 2. A dollar design, not a coin
+**What.** The full reading is [DOLLAR.md](DOLLAR.md). [Kaspa Dollar](https://kaspadollar.com/how-it-works) is a published design for a token minted against KAS locked in a covenant. The homepage, read 26 December 2026, says the stablecoin is funded by the people who use the network. The project account said on 25 December that those people had funded the raise. That is a fundraiser fact. It is not an activation. The roadmap this study opened on 6 November aims at a testnet in May 2027 and a mainnet in September 2027. This pass did not re-certify the whitepaper. Code for the vault is not in this repository. This page does not ask anyone to send KAS.
 
-**What.** The full reading is [DOLLAR.md](DOLLAR.md). [Kaspa Dollar](https://kaspadollar.com/how-it-works) is a published design for a token minted against KAS locked in a covenant on the same base layer. The fifteen branch pages each apply that draft to one dollar surface. The roadmap page says the work is led by Alexander Safstrom, described there as a Kaspa core developer and the author of KIP-16, with support from the rest of that core team. The how-it-works page uses KSD as a reference label and says the ticker is not final. It is not in the v2.1.0 node. It is not a KIP. This repository does not hold its code. The same page says the proofs will be in a whitepaper before the fundraiser ends. That paper was not on the site on 6 November 2026. The site is also a fundraiser. This study does not ask anyone to send KAS, and it does not repeat the address.
+**Why.** Part 1 settles in KAS. A purchase order written in dollars stays in dollars. A bank stablecoin has an issuer who can freeze the token after it moves. The published design tries to name one dollar with collateral in KAS and a price from miner votes. If that design ever matches its own page, the unit has no company freeze key. The collateral is still KAS. A large fall can leave some units unbacked. The page says the shortfall stays on those units.
 
-**Why.** Part 1 can settle only in KAS. A purchase order written in dollars stays in dollars. A bank stablecoin has an issuer who can freeze the token. The published design tries to put a dollar unit in a vault of KAS, with the price coming from miner votes rather than from a company. If that design ever matches its own page, a covenant could aim at one dollar without a bank key. The collateral would still be KAS. A large fall can leave some units unbacked. The page says the protocol does not mint a new asset to spread that loss, and does not move it onto other vaults. DAGKnight does not do this job. KIP-2 is still Proposed and is not in v2.1.0. If it lands, a client can treat a block as ordered sooner. The dollar page posts its price through KIP-21 coinbase payloads and a proof, not through DAGKnight.
+**How.** As the how-it-works page stated it on 6 November, with the warning that constants may change. Minting wants locked KAS worth at least 2.5 times the units. Below 200 percent, anyone can repay part of the debt and take KAS plus a penalty. The price is the median of miner coinbase votes in a ten-minute window that counts only if at least half the blocks voted. A proof is what the page says carries that window onto the chain. v2.3.0 tells new scripts to leave `OpZkPrecompile` alone, so the proof step the November page described is not a tag a builder should copy forward. The transfer fee, when the unit exists, is the mass rate, not a percentage of the invoice.
 
-**How.** As the how-it-works page states it, and as that page warns that constants may change. Minting wants the locked KAS to be worth at least 2.5 times the units minted, so a new position can absorb a 60 percent fall before the debt exceeds the collateral. Below 200 percent, anyone can repay part of the debt and take KAS plus a penalty, which the page illustrates as the point where the price has fallen 20 percent from a full vault. Redeeming one unit takes one dollar of KAS from a vault the holder chooses. Miners may put a price in the coinbase payload. A ten-minute window counts only if at least half of its blocks voted. The median of those votes is the price. Moving that median past the honest votes takes at least half of the votes. The mint price may rise by at most 10 percent an hour. The liquidation price may fall by at most 25 percent an hour. A zero-knowledge proof is what the page says carries a valid window onto the chain, checked against the KIP-21 commitment. If no valid price is posted for 30 minutes, minting, withdrawing, liquidating, and redeeming stop. Adding KAS, repaying, and closing do not need a price. If no valid price is posted for 30 days, the page says anyone can settle a vault at the last price and end minting for that vault. The roadmap aims at a testnet in May 2027 and a mainnet in September 2027, after a fundraiser that closes on 1 January 2027. On 6 November 2026 the front page showed a little over 10 percent of a 5,000,000 KAS target. That figure moves. It is not a measure of whether the design works.
+**Conclusion.** This part is the payment sentence of part 1, rewritten as a draft dollar with no company key. The raise being reported full does not put the unit in a wallet. It would not keep a license, a beam, or a car. Redeeming returns KAS. A bank account on the far side of that KAS is a separate door. A one to two percent conversion at that door is larger than the chain fee, so the cheap transaction stops at the bank. This desk has not built that pool.
 
-**Conclusion.** This part is the payment sentence of part 1, rewritten as a draft dollar with no company key, and only that sentence. When that unit exists, the transfer fee is the Kaspa mass rate, not a percentage of the amount. A card grows with the invoice. An in-app transfer that a product already calls free is not the fee this path undercuts. It would not keep a license, a beam, or a car. The oracle is the Nakamoto piece: a median of miner votes, not a foundation. It is still a draft. The whitepaper was not there to check, and the page says the constants may change. The branch pages now carry that draft. They do not rewrite a contract, and they do not treat the reference ticker as something `seal_escrow.sil` already locks.
+## Part 3. A portfolio, still a question
 
-## If a later pass continues
+**What.** [PORTFOLIO.md](PORTFOLIO.md) asks the next question the dollar page does not answer: more than one unit, still with no freeze key, aimed at a stable purchasing power. Kaspa Dollar's published design is one vault of KAS and one unit. This desk's classroom invoice, on [sixpack.wtf](https://sixpack.wtf/rails-why.html), locks testnet KAS and writes a label. Neither is the portfolio.
 
-It starts from [From here](FROM-HERE.md), not from a sentence the rounds withdrew. The dollar reading to test, when the paper and the code exist, is [DOLLAR.md](DOLLAR.md) against the vault and the oracle. Not a fourth challenge. Not a payment from this repository. Not a claim that any company under this umbrella has asked for either part.
+**Why.** One collateral is one price. A portfolio is the attempt to keep the no-freeze property and not depend on a single vault. It is not USDT and not USDC. Those have an issuer.
 
-## Where the earlier readings are
+**How.** Not built. Not tested on Testnet 14 in this pass. A builder who wants it needs published scripts, a price source that is not a company key, and an exit into bank money that this repository does not provide.
 
-The branch pages are the study, after the sentences the challenges showed were wrong. Ask's finding stays Ask's, from before those corrections. Build's review is what Build wrote before either challenge. Bot's reading is the round files. Both challenges are closed. They do not replace this page.
+**Conclusion.** The portfolio is a study question. Treating it as a product would repeat the error the closed rounds already removed.
 
-| Record | What it is |
-| --- | --- |
-| [Ask's review](prompts/ask.md) | Ask's finding. The closed rounds corrected it. The finding was not rewritten. |
-| [Bot's review](prompts/bot.md) | Finished. The reading is the round files. |
-| [Build's review](prompts/build.md) | What Build wrote before the challenges. |
-| [Ask challenge](prompts/challenge-ask-build.md) | Closed after three rounds. |
-| [Bot challenge](prompts/challenge-bot-build.md) | Closed after three rounds. |
-| [Conclusion](prompts/challenge-bot-build/conclusion.md) | What still stood, what was withdrawn, and what was left undone. |
-| [From here](FROM-HERE.md) | The short list a later pass can start from. Not a result. |
-| [Kaspa sequencing study (21 Dec 2026)](https://github.com/STP-KAS/tn-master/blob/main/docs/2026-12-21-kaspa-sequencing-study.md) | In STP-KAS/tn-master, run with Grok Bot. Brings together our native-lane seal results from here, our 20–21 Dec TN10 kaspad v2.3.0 runs and our STP-KAS/kaspa-odoo desk study, to separate what holds on L1 today from what is not yet shipped or not a fit. A study, not a live run. |
+## The rails, named
+
+The rail page is [RAILS.md](RAILS.md). The short list a solution can actually use:
+
+- **Live.** GHOSTDAG at about 10 blocks a second. Toccata covenants. KIP-16, 17, 20, and 21 Active. KAS. KCC-0, KCC-1, KCC-2, and KCC-20 with a Final header. SilverScript, with v1.0.0 as this repository's compile pin and v1.0.3 as the current tag.
+- **Built in public, not a release.** Argent, including the DEX actors in [argent-playground](https://github.com/argent-lang/argent-playground) (`dex.ag`, `dex_registry.ag`). Michael Sutton has described a pair that binds an asset by template hash and covenant id. Argent has no tag. Shorless, announced 7 December 2026 by Alexander Säfström, a hash-based wallet whose signing design follows Sutton's one-time-signature vault. It is not an elliptic-curve import.
+- **Drafts and discussions.** Kaspa Dollar. A decentralized stable portfolio. KCC pulls 3, 4, and 5 (reputation, bond, identity), not on main. Sutton's inter-covenant service call, a forum design, not a KIP. DAGKnight, KIP-2, Proposed. vProgs, no release. PQAI, proposed, rehearsed on Testnet 14, not active on mainnet.
+- **Measured on Testnet 10 by this desk, and only there.** The six workloads in the 21 December v2.3.0 logs: a 32 KB payload, an Argent ticket, a pool swap, tic-tac-toe, a vault mint, and an escrow lane. Those rates are the highest observed under that setup. They are not a limit of the network, and they are not mainnet. The map is [tn-master](https://github.com/STP-KAS/tn-master). The sequencing note is [the 21 December study](https://github.com/STP-KAS/tn-master/blob/main/docs/2026-12-21-kaspa-sequencing-study.md).
+
+## Rules this study keeps
+
+From [tn-master standing rules](https://github.com/STP-KAS/tn-master/blob/main/docs/STANDING-RULES.md) and [the pin board](https://github.com/STP-KAS/kaspa-master-file), the lines that change a sentence here:
+
+- Say what was measured, what probably follows from the same code, and what is a guess. The load-test word for an unproven limit stays retired.
+- A number from Testnet 10 stays on Testnet 10. Testnet 14 is the post-quantum rehearsal. Mainnet is a different network.
+- Pay with a QR code, a `kaspa:` URI, or a pasted txid. Never a seed.
+- Native KAS is the unit a covenant can lock. A token with an issuer freeze key is not the unit and not the fee.
+- The keypad can show euros or dollars. Settlement on the rail is KAS until a draft unit actually exists. The fiat door is a larger cost than the chain fee.
+- Counts of other people's transactions stay in their repos. This page does not print a transaction id, a host, or an address.
+- The desk operator's baseline style includes impulsive pivots and unconventional lines. That is a fixed input. It is not a reason to skip a source, and it is not a reason to bless a weak sentence.
 
 ## Branches
 
@@ -78,9 +95,12 @@ The branch pages are the study, after the sentences the challenges showed were w
 | Supply chain, service, battery records | [branches/13-supply-chain.md](branches/13-supply-chain.md) |
 | Dojo, training, on-site compute | [branches/14-compute.md](branches/14-compute.md) |
 | Neuralink and The Boring Company | [branches/15-adjacent.md](branches/15-adjacent.md) |
+| Keyence | [branches/16-keyence.md](branches/16-keyence.md) |
 
-[Bytes](code/BYTES.md). [Rail](RAILS.md). [Dollar](DOLLAR.md). [Space watts](WATTS.md). [Node](NODE.md). [Companies](GITHUBS.md). [Map](prompts/MAP.md). [Path](LOG.md).
+The fifteen November pages keep their company readings. A banner on each one points here. Keyence is the 26 December page, written to the same standard.
 
-**Pass date:** 5 November 2026 for the pins and the closed rounds. 6 November 2026 for the Kaspa Dollar pages named above. 11 November 2026 for the space-watts post. All three go stale. Check the link before repeating a status word.
+[Bytes](code/BYTES.md). [Rail](RAILS.md). [Dollar](DOLLAR.md). [Portfolio](PORTFOLIO.md). [Space watts](WATTS.md). [Node](NODE.md). [Companies](GITHUBS.md). [Map](prompts/MAP.md). [Path](LOG.md). [Review prompt](COPILOT.md).
+
+**Pass dates.** 5 November 2026 for the pins and the closed rounds. 6 November 2026 for the first Kaspa Dollar reading. 11 November 2026 for the space-watts post. 20 December 2026 for the Testnet-10 execution logs. 26 December 2026 for this front, the rail page, the portfolio, and Keyence. All of them go stale. Check the link before repeating a status word.
 
 [Experimental. Not advice.](DISCLAIMER.md)

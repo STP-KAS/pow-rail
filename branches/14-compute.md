@@ -1,5 +1,8 @@
 # Dojo, training, and on-site compute
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 Tesla has built training clusters, including the Dojo line, and a general compute appetite that Terafab and Starmind are also answers to. The public protocol in this branch is [TTPoE](https://github.com/teslamotors/ttpoe): Tesla Transport Protocol over Ethernet, a layer-2 fabric for very high bandwidth, published as a kernel module and a protocol disclosure. [liblithium](https://github.com/teslamotors/liblithium) is a small cryptography library. Neither is waiting on a consensus algorithm.
 
 ## 1. Exposure

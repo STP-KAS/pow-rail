@@ -6,6 +6,16 @@ Entries are appended. A later pass does not delete an earlier idea to make the h
 
 No seeds, no keys, no private machine paths.
 
+## 2026-12-26, the rails and the portfolio
+
+The author asked for the study to be rewritten. Kaspa Dollar was still a draft, and the people who had found it interesting had funded the raise, so the author treated a stablecoin as coming and asked to go further: a decentralized stable portfolio, with no freeze. The rewrite had to dig through the rails, not only the companies. tn-master and kaspa-master-file were to be read, including the standing rules, and implemented in the study. The same standard was then to be applied to Keyence, the Japanese company. Each study needed a prompt for Copilot. There was no rush. The rule stayed: sell the solution, not the coin. Testnet 14 was available if a test was required.
+
+What was checked: the pin board's Now section, tn-master standing rules and the December run index, the 20 December pow-rail logs already on this repository, SilverScript v1.0.3 and rusty-kaspa v2.3.0, the Kaspa Dollar homepage, the Keyence company pages, the Odoo about page, Shorless as announced on 7 December, Argent's playground DEX, and the unmerged KCC-3/4/5 pull. The GitHub organization counts for the Tesla and SpaceX umbrella were fetched again. They matched the November table.
+
+What was not done: no Testnet 14 transaction. The dollar donation address was not read on a node, so the "funded" figure stays the project's statement and the posts around it. The whitepaper was not re-opened. Keyence's securities filing was not opened. tn-master and the pin board were not edited. The closed Ask and Bot rounds were not reopened.
+
+The front, the rail page, the dollar status, the portfolio question, the Keyence branch, and the Copilot prompt are this pass. The fifteen company pages keep their November readings, with a banner pointing at the new front.
+
 ## 2026-11-05, start
 
 The author asked for a fit audit. Public proof of work, read as Kaspa, set next to SpaceX, Tesla, and the companies around them. Not a sale. The author sells nothing and the network sells nothing. The goal named was decentralization and Nakamoto consensus.

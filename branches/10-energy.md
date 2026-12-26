@@ -1,5 +1,8 @@
 # Tesla energy
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 Tesla Energy is Megapack, Powerwall, solar, and the trading and aggregation software around them, including Autobidder. [nempy](https://github.com/teslamotors/nempy) is a public model of how the Australian National Electricity Market dispatches. It is a model of a market an operator already runs. It is not that operator.
 
 ## 1. Exposure

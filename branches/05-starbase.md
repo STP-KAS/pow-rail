@@ -1,5 +1,8 @@
 # Starbase and the factories
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 Starbase, the Hawthorne and other factories, and the supplier web around them are manufacturing branches. They buy parts, run tests, move hardware across borders, and keep inspection records for years. Almost none of that code is public. The exposure is the vendor in the middle of the record and the vendor in the middle of the payment.
 
 ## 1. Exposure

@@ -1,5 +1,8 @@
 # Starmind
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 Starmind is the name used in 2026 for a planned orbital compute constellation, distinct from Starlink broadband. Public reporting, not linked on this page, describes prototypes aimed at 2027 and a much larger build after that. No Starmind software repository was found. Nothing is flying under this note's evidence.
 
 The problems on the critical path are power, heat, radiation, laser links, and launch mass. A terrestrial blockDAG does not run inference in orbit.

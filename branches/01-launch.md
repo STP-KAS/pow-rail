@@ -1,5 +1,8 @@
 # Launch: Falcon, Starship, Dragon
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 SpaceX flies Falcon 9, Falcon Heavy, Starship, and Dragon. The public code for this branch is thin. [SpaceExplorationTechnologies](https://github.com/SpaceExplorationTechnologies) has GPL forks of Linux and U-Boot, not the guidance software. Range safety, the launch license, and the vehicle stay with the company and the licensing state.
 
 ## 1. Exposure

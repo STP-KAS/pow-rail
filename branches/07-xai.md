@@ -1,5 +1,8 @@
 # xAI and Grok
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 xAI is the model group. In 2026 reporting it sits inside SpaceX, and the GitHub org [xai-org](https://github.com/xai-org) presents itself as SpaceXSI. Public code includes [grok-1](https://github.com/xai-org/grok-1) (the 2024 Apache release), prompts, API SDKs, grok-build, and the For You code covered under [X](08-x.md). Later Grok models are hosted. They are not in `grok-1`.
 
 ## 1. Exposure

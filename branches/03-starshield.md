@@ -1,5 +1,8 @@
 # Starshield
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 Starshield is the government-oriented side of Starlink. The customer is a state. The point of the product, for that customer, is that a known operator can be directed.
 
 ## 1. Exposure

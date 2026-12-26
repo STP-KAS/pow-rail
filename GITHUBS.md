@@ -1,5 +1,11 @@
 # Which GitHub is which
 
+**26 December 2026 recheck.** The GitHub API still reported these public-repository counts: SpaceExplorationTechnologies 6 (organization updated 22 December 2026; the newest push among the six remained `enterprise-api` on 4 August 2025), teslamotors 67, xai-org 12, twitter 102, neuralink 4, boringcompany 1. The November table is unchanged on that point. Flight software is still not in the six-repository SpaceX organization.
+
+Keyence has no company organization in the search this pass ran. The company study uses [keyence.co.jp](https://www.keyence.co.jp/company/). A third-party PLC socket repository is not Keyence. The page is [branches/16-keyence.md](branches/16-keyence.md).
+
+Rails, not company orgs: [kaspanet/silverscript](https://github.com/kaspanet/silverscript) v1.0.3, [kaspanet/rusty-kaspa](https://github.com/kaspanet/rusty-kaspa) v2.3.0, [argent-lang/argent](https://github.com/argent-lang/argent), [argent-lang/argent-playground](https://github.com/argent-lang/argent-playground) (`dex.ag`), [michaelsutton/kaspa-ots-chain](https://github.com/michaelsutton/kaspa-ots-chain), [shorless.com](https://shorless.com). None of those is a SpaceX, Tesla, or Keyence repository.
+
 Company code and lookalike orgs, as listed on 5 November 2026. A new repo in a real org matters. A repo that only shares a name does not.
 
 ## Companies

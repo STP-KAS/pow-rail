@@ -1,5 +1,8 @@
 # Tesla vehicles, FSD, robotaxi
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 Tesla sells cars, driver-assistance and supervised self-driving software, and is building a robotaxi service. The public protocols are [vehicle-command](https://github.com/teslamotors/vehicle-command) and [fleet-telemetry](https://github.com/teslamotors/fleet-telemetry). The car executes a command when the command matches a key in the vehicle keychain. Telemetry goes to a server the owner or the fleet operator chose. Both designs are already decentralized in the only way that matters for safety: the car does not ask a blockchain what to do.
 
 ## 1. Exposure

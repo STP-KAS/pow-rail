@@ -1,5 +1,8 @@
 # Neuralink and The Boring Company
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 These companies share a founder with SpaceX and Tesla. They are not folders in those companies' GitHub orgs. They are here so the map is complete, and so the rail is not forced onto work it would harm.
 
 ## Neuralink

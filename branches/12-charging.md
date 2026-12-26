@@ -1,5 +1,8 @@
 # Charging
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 Superchargers and destination chargers bill a session to a Tesla account, a card, or a roaming partner. Roaming adds more companies (the roaming hub, the other network, the card acquirer). Any one of them can suspend a token. The contactor in the stall is hardware the site operator controls. It is not a transaction output.
 
 ## 1. Exposure

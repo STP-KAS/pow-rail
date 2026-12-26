@@ -1,5 +1,8 @@
 # Starlink
 
+> **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
+
+
 Starlink is the broadband constellation and the service around it. Public code: [enterprise-api](https://github.com/SpaceExplorationTechnologies/enterprise-api) and the GPL router tree [starlink-wifi](https://github.com/SpaceExplorationTechnologies/starlink-wifi). The radio, the account, and the billing relationship are SpaceX's.
 
 ## 1. Exposure
