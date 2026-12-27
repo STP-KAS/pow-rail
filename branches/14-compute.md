@@ -2,6 +2,8 @@
 
 > **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
 
+> **27 December 2026, working branch `study/tn14-branch-sims-2026-12-27`.** Testnet 14 mined the seals for this page. Native payments, where the [workload log](../docs/tn14-branch-workloads-2026-12-27.md) lists them, were mined too. The map is [the 27 December rail map](../docs/branch-rails-2026-12-27.md). No company named here uses or endorses Kaspa. vProgs were not called. Kaspa Dollar was not minted. The November reading stays. This branch does not replace `main`.
+
 
 Tesla has built training clusters, including the Dojo line, and a general compute appetite that Terafab and Starmind are also answers to. The public protocol in this branch is [TTPoE](https://github.com/teslamotors/ttpoe): Tesla Transport Protocol over Ethernet, a layer-2 fabric for very high bandwidth, published as a kernel module and a protocol disclosure. [liblithium](https://github.com/teslamotors/liblithium) is a small cryptography library. Neither is waiting on a consensus algorithm.
 

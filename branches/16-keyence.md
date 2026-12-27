@@ -2,6 +2,8 @@
 
 Experimental. Not advice. Not a claim that Keyence uses any of this. Not an offer to Keyence.
 
+**27 December 2026, working branch `study/tn14-branch-sims-2026-12-27`.** Twenty inspection seals, one native payment, and one draft-labeled native payment for this page were mined on Testnet 14. The map is [the 27 December rail map](../docs/branch-rails-2026-12-27.md). The counts are [the workload log](../docs/tn14-branch-workloads-2026-12-27.md). Keyence does not use or endorse Kaspa. The image and the point cloud stay off the chain. vProgs were not called. Kaspa Dollar was not minted. This branch does not replace `main`.
+
 Keyence is the Japanese company the desk asked to be read at the same standard as the SpaceX, Tesla, and Odoo studies. Speech-to-text had rendered the name as Kiyans. The company page says キーエンス, Keyence Corporation.
 
 Pass date: 26 December 2026. Primary pages opened that day: [company](https://www.keyence.co.jp/company/), [profile](https://www.keyence.co.jp/company/profile.jsp), [business](https://www.keyence.co.jp/company/business/). A GitHub search for an official organization did not find one. Third-party PLC socket code is not the company.
