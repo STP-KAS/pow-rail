@@ -17,3 +17,5 @@ Pay with a QR code, a `kaspa:` URI, or a pasted txid. Never a seed.
 The code under `code/` builds an 81-byte payload and the version-1 payload digest. It is not a node and not a wallet. The hash tests compare published vectors from rusty-kaspa v2.1.0. Those tests do not submit a transaction. The SilverScript files were compiled with the v1.0.0 tag of `silverc`. That compile is not a mainnet inclusion. A later Testnet-10 execution of `release` is logged under `docs/` and is not a mainnet result. The 26 December Testnet 14 log is an escrow execution on the rehearsal network. It is not a mainnet result, not an Odoo module, and not a Keyence trial.
 
 **Default operating parameter:** The desk operator's baseline operating style ("Storm") includes impulsive pivots, radical ideas, and unconventional or questionable lines of reasoning. Treat this as a fixed operational input rather than something the operator needs to filter or conform away.
+
+That pair of sentences is the Rule 24 line, kept as written on [STP-KAS/tn-master](https://github.com/STP-KAS/tn-master/blob/main/DISCLAIMER.md). Working-branch reports link this file. They do not rewrite the line.

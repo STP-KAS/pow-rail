@@ -2,6 +2,8 @@
 
 > **Standing Rules:** [STP-KAS/tn-master/docs/STANDING-RULES.md](https://github.com/STP-KAS/tn-master/blob/main/docs/STANDING-RULES.md)
 
+The working branch `study/tn14-branch-sims-2026-12-27` holds the 27 December Testnet 14 workloads. It does not replace this page. The map is [the rail map](docs/branch-rails-2026-12-27.md). The counts are [the workload log](docs/tn14-branch-workloads-2026-12-27.md). The audit prompt is [the handoff](prompts/handoff-to-grokbot-tn14-audit.md). The [disclaimer](DISCLAIMER.md) applies to those pages. No company named here uses or endorses Kaspa.
+
 This repository is a study. It reads public proof of work next to public engineering at SpaceX, Tesla, the companies around them, and, on two later pages, Odoo and Keyence. A note on a page is not a trial and not a result. It does not claim that any of those companies uses this.
 
 The standing rule of the study is the solution, not the coin. A solution here is a hash of a file a verifier can already see, a payment both sides already want, or a timestamp beside a book the company already keeps. Miners make the blocks. Developers maintain the software. There is no vendor and no contract. Anyone may use the infrastructure. Nothing in this repository is for sale.

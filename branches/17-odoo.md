@@ -2,6 +2,8 @@
 
 Experimental. Not advice. Not a claim that Odoo SA, the Odoo Community Association, a partner, or a customer uses any of this. Not an offer to them.
 
+**27 December 2026, working branch `study/tn14-branch-sims-2026-12-27`.** Twenty receipt seals, one native payment, and one draft-labeled native payment for this page were mined on Testnet 14. The map is [the 27 December rail map](../docs/branch-rails-2026-12-27.md). The counts are [the workload log](../docs/tn14-branch-workloads-2026-12-27.md). Odoo does not use or endorse Kaspa. The database stays off the chain. vProgs were not called. Kaspa Dollar was not minted. This branch does not replace `main`.
+
 Odoo is the company the desk asked to be read at the same standard as the SpaceX, Tesla, and Keyence studies. Speech-to-text had rendered the name as Udo. The company is Odoo SA. This page is the study. [kaspa-odoo](https://github.com/STP-KAS/kaspa-odoo) points here. The fork [STP-KAS/odoo](https://github.com/STP-KAS/odoo) stays `odoo/odoo` branch `20.0`. This pass did not patch a module.
 
 Pass date: 26 December 2026. The about page was opened again that day. The OCA posts linked below were read earlier the same day and were not reopened in the recheck.

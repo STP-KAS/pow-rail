@@ -1,0 +1,724 @@
+{
+  "network": "testnet-14",
+  "runner": "grok-build",
+  "os": "windows",
+  "evidence": "single-node",
+  "dualNodeVerified": false,
+  "startedAt": "2026-12-27T07:13:10.926Z",
+  "serverVersion": "2.3.0-tn14.1",
+  "diskFloorOk": true,
+  "seals": {
+    "launch": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "starlink": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "starshield": {
+      "submitted": 6,
+      "accepted": 6,
+      "mined": 6,
+      "rejected": 0,
+      "feeSompi": "1023000",
+      "mass": "10230"
+    },
+    "starmind": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "starbase": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "terafab": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "xai": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "x": {
+      "submitted": 12,
+      "accepted": 12,
+      "mined": 12,
+      "rejected": 0,
+      "feeSompi": "2046000",
+      "mass": "20460"
+    },
+    "vehicles": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "energy": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "optimus": {
+      "submitted": 6,
+      "accepted": 6,
+      "mined": 6,
+      "rejected": 0,
+      "feeSompi": "1023000",
+      "mass": "10230"
+    },
+    "charging": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "supply": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "compute": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "neuralink": {
+      "submitted": 1,
+      "accepted": 1,
+      "mined": 1,
+      "rejected": 0,
+      "feeSompi": "170500",
+      "mass": "1705"
+    },
+    "boring": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "keyence": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    },
+    "odoo": {
+      "submitted": 20,
+      "accepted": 20,
+      "mined": 20,
+      "rejected": 0,
+      "feeSompi": "3410000",
+      "mass": "34100"
+    }
+  },
+  "sealWindows": [
+    {
+      "acceptedIdsIncludingCoinbase": 59,
+      "ownFleetSeen": 48,
+      "missing": 0,
+      "removedChainBlocks": 0
+    },
+    {
+      "acceptedIdsIncludingCoinbase": 58,
+      "ownFleetSeen": 48,
+      "missing": 0,
+      "removedChainBlocks": 0
+    },
+    {
+      "acceptedIdsIncludingCoinbase": 62,
+      "ownFleetSeen": 48,
+      "missing": 0,
+      "removedChainBlocks": 0
+    },
+    {
+      "acceptedIdsIncludingCoinbase": 61,
+      "ownFleetSeen": 48,
+      "missing": 0,
+      "removedChainBlocks": 0
+    },
+    {
+      "acceptedIdsIncludingCoinbase": 57,
+      "ownFleetSeen": 48,
+      "missing": 0,
+      "removedChainBlocks": 0
+    },
+    {
+      "acceptedIdsIncludingCoinbase": 56,
+      "ownFleetSeen": 48,
+      "missing": 0,
+      "removedChainBlocks": 0
+    },
+    {
+      "acceptedIdsIncludingCoinbase": 28,
+      "ownFleetSeen": 17,
+      "missing": 0,
+      "removedChainBlocks": 0
+    }
+  ],
+  "payments": {
+    "rows": {
+      "launch": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "starlink": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "starshield": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "starmind": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "starbase": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "terafab": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "xai": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "x": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "vehicles": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "energy": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "optimus": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "charging": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "supply": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "compute": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "boring": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "keyence": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      },
+      "odoo": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "316900",
+        "mass": "3169",
+        "sompiPerGram": 100
+      }
+    },
+    "latencyMs": {
+      "n": 17,
+      "p50": 633,
+      "p90": 643,
+      "p95": 644,
+      "p99": 644,
+      "max": 644
+    },
+    "daaDelta": {
+      "n": 17,
+      "p50": 6,
+      "p90": 6,
+      "p95": 6,
+      "p99": 6,
+      "max": 6
+    },
+    "neuralink": {
+      "submitted": 0,
+      "reason": "no medical or neural payment was built"
+    }
+  },
+  "ksdSimulated": {
+    "rows": {
+      "launch": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "starlink": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "starshield": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "starmind": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "starbase": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "terafab": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "xai": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "x": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "vehicles": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "energy": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "optimus": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "charging": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "supply": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "compute": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "boring": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "keyence": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      },
+      "odoo": {
+        "submitted": 1,
+        "accepted": 1,
+        "mined": 1,
+        "rejected": 0,
+        "feeSompi": "588300",
+        "mass": "5883",
+        "sompiPerGram": 100
+      }
+    },
+    "latencyMs": {
+      "n": 17,
+      "p50": 994,
+      "p90": 1070,
+      "p95": 1080,
+      "p99": 1080,
+      "max": 1080
+    },
+    "daaDelta": {
+      "n": 17,
+      "p50": 19,
+      "p90": 19,
+      "p95": 19,
+      "p99": 19,
+      "max": 19
+    },
+    "unit": "native-tKAS",
+    "minted": false,
+    "neuralink": {
+      "submitted": 0,
+      "reason": "no draft-unit payment was built for that branch"
+    }
+  },
+  "p2sh": {
+    "shape": "OP_DATA_2 id OP_DROP OP_TRUE",
+    "submitted": 24,
+    "accepted": 24,
+    "rejected": 0,
+    "mined": 24,
+    "feeSompi": "1380000",
+    "mass": "13800",
+    "sompiPerGram": 100
+  },
+  "canaries": {
+    "100": {
+      "submitted": 5,
+      "mined": 5,
+      "latencyMs": {
+        "n": 5,
+        "p50": 325,
+        "p90": 327,
+        "p95": 327,
+        "p99": 327,
+        "max": 327
+      },
+      "daaDelta": {
+        "n": 5,
+        "p50": 7,
+        "p90": 7,
+        "p95": 7,
+        "p99": 7,
+        "max": 7
+      }
+    },
+    "500": {
+      "submitted": 5,
+      "mined": 5,
+      "latencyMs": {
+        "n": 5,
+        "p50": 319,
+        "p90": 322,
+        "p95": 322,
+        "p99": 322,
+        "max": 322
+      },
+      "daaDelta": {
+        "n": 5,
+        "p50": 7,
+        "p90": 7,
+        "p95": 7,
+        "p99": 7,
+        "max": 7
+      }
+    },
+    "2500": {
+      "submitted": 5,
+      "mined": 5,
+      "latencyMs": {
+        "n": 5,
+        "p50": 313,
+        "p90": 315,
+        "p95": 315,
+        "p99": 315,
+        "max": 315
+      },
+      "daaDelta": {
+        "n": 5,
+        "p50": 7,
+        "p90": 7,
+        "p95": 7,
+        "p99": 7,
+        "max": 7
+      }
+    }
+  },
+  "cltv": {
+    "lockDaaDelta": 120,
+    "early": {
+      "accepted": false,
+      "message": "RPC Server (remote error) -> Rejected transaction [id]: failed to verify the signature script: signature script is not push only"
+    },
+    "after": {
+      "accepted": false,
+      "message": "RPC Server (remote error) -> Rejected transaction [id]: failed to verify the signature script: signature script is not push only",
+      "feeSompi": "167500",
+      "mass": "1674"
+    },
+    "waitedMs": 0,
+    "reachedLock": true
+  },
+  "witness": {
+    "tried": 5,
+    "payload81MagicOk": 0,
+    "pruned": false
+  },
+  "stability": {
+    "syncedAfter": true,
+    "serverVersionAfter": "2.3.0-tn14.1",
+    "virtualDaaEnd": "1574566",
+    "blueScoreEnd": "1572587",
+    "mempoolSizeAfter": "0",
+    "sinkBlue": null,
+    "crashes": 0
+  },
+  "rule21": [
+    "lock-time spend after the lock was rejected",
+    "sink color read failed: RPC Server (remote error) -> Block [id] doesn't have any merger block."
+  ],
+  "notes": [
+    "Kaspa Dollar was not minted. ksdSimulated payments are native tKAS.",
+    "vProgs were not called.",
+    "Neuralink recordings, vehicle traces, inspection images, and prompts were not broadcast.",
+    "This count is one desktop node. It is not the multi-host tn-master campaign."
+  ],
+  "virtualDaaStart": "1574265",
+  "feeEstimateBefore": {
+    "prioritySompiPerGram": 100,
+    "normalSompiPerGram": 100,
+    "lowSompiPerGram": 100
+  },
+  "ambientProbe": {
+    "seconds": 3,
+    "acceptedIds": 28,
+    "acceptedIdsPerSecond": 9.33,
+    "removedChainBlocks": 0
+  },
+  "isolatedAddresses": 106,
+  "splitTransactions": 1,
+  "sealLatencyMs": {
+    "n": 305,
+    "p50": 446,
+    "p90": 672,
+    "p95": 720,
+    "p99": 771,
+    "max": 790
+  },
+  "sealDaaDelta": {
+    "n": 305,
+    "p50": 11,
+    "p90": 16,
+    "p95": 20,
+    "p99": 20,
+    "max": 20
+  },
+  "mix": {
+    "submitToLastPollSeconds": 0.349,
+    "minedInSet": 39,
+    "missing": 0,
+    "ownFleetPerSecond": 111.748,
+    "evidenceA": {
+      "method": "block-bodies",
+      "acceptedIds": 43,
+      "ownFleet": 39,
+      "coinbase": 3,
+      "user": 42,
+      "externalUser": 3,
+      "blocksRead": 3,
+      "markerFailed": false
+    },
+    "removedChainBlocks": 0
+  },
+  "feeEstimateAfter": {
+    "prioritySompiPerGram": 100,
+    "normalSompiPerGram": 100,
+    "lowSompiPerGram": 100
+  },
+  "totals": {
+    "sealSubmitted": 305,
+    "sealMined": 305
+  },
+  "finishedAt": "2026-12-27T07:13:25.291Z"
+}

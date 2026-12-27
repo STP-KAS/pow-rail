@@ -2,6 +2,8 @@
 
 > **26 December 2026.** The company reading below is the November pass. The rail, the dollar draft, and the portfolio question moved. Read [the rail](../RAILS.md), [the dollar](../DOLLAR.md), and [the portfolio](../PORTFOLIO.md) before this page. Nothing on this page was tried at the company.
 
+> **27 December 2026, working branch `study/tn14-branch-sims-2026-12-27`.** Testnet 14 mined the seals for this page. Native payments, where the [workload log](../docs/tn14-branch-workloads-2026-12-27.md) lists them, were mined too. The map is [the 27 December rail map](../docs/branch-rails-2026-12-27.md). No company named here uses or endorses Kaspa. vProgs were not called. Kaspa Dollar was not minted. The November reading stays. This branch does not replace `main`.
+
 
 Tesla Energy is Megapack, Powerwall, solar, and the trading and aggregation software around them, including Autobidder. [nempy](https://github.com/teslamotors/nempy) is a public model of how the Australian National Electricity Market dispatches. It is a model of a market an operator already runs. It is not that operator.
 

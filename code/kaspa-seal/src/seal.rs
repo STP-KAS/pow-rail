@@ -6,7 +6,7 @@
 //! offset  len  field
 //! 0       13   ASCII "pow-rail/seal"
 //! 13      1    version = 1
-//! 14      1    branch (1..=15)
+//! 14      1    branch (1..=17). Bytes 16 and 17 are study labels, not company integrations.
 //! 15      1    kind
 //! 16      1    flags, bit 0 set when `aux` is present
 //! 17      32   primary document hash (unkeyed BLAKE3)
@@ -45,6 +45,10 @@ pub enum Branch {
     Supply = 13,
     Compute = 14,
     Adjacent = 15,
+    /// Study byte for a Keyence inspection hash. Not a company integration.
+    Keyence = 16,
+    /// Study byte for an Odoo record hash. Not a module and not a company integration.
+    Odoo = 17,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -122,6 +126,8 @@ impl Branch {
             13 => Branch::Supply,
             14 => Branch::Compute,
             15 => Branch::Adjacent,
+            16 => Branch::Keyence,
+            17 => Branch::Odoo,
             other => return Err(SealError::BadBranch(other)),
         })
     }
@@ -261,6 +267,8 @@ mod tests {
             (Branch::Supply, Kind::PassportExtract),
             (Branch::Compute, Kind::Eval),
             (Branch::Adjacent, Kind::PublicFile),
+            (Branch::Keyence, Kind::Inspection),
+            (Branch::Odoo, Kind::Receipt),
         ];
         for (branch, kind) in kinds {
             let payload = encode_seal(&Seal { branch, kind, primary: [9; 32], aux: None });
