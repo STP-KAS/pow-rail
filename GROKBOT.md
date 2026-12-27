@@ -104,3 +104,52 @@ Links named and not opened:
 ### Findings start
 
 Append filled findings below this line.
+
+### Finding — 27 December 2026 (Testnet 14 branch workloads audit & three-host verification)
+
+Date: 2026-12-27 (CET)
+
+Surface: Grok Bot (`TN10 ops`)
+
+Commit reviewed: `6d51f7e` on `study/tn14-branch-sims-2026-12-27` (branched from `main` `cb66e40`)
+
+Links opened:
+- [prompts/handoff-to-grokbot-tn14-audit.md](prompts/handoff-to-grokbot-tn14-audit.md)
+- [docs/branch-rails-2026-12-27.md](docs/branch-rails-2026-12-27.md)
+- [docs/tn14-branch-workloads-2026-12-27.md](docs/tn14-branch-workloads-2026-12-27.md)
+- [docs/tn14-branch-workloads-2026-12-27.summary.json](docs/tn14-branch-workloads-2026-12-27.summary.json)
+- [code/covenant/timeout-vault.md](code/covenant/timeout-vault.md)
+- [code/sim/tn14-workloads.mjs](code/sim/tn14-workloads.mjs)
+- [code/sim/README.md](code/sim/README.md)
+- [code/kaspa-seal](code/kaspa-seal) (`cargo test --offline`: 17/17 passed)
+- [FROM-HERE.md](FROM-HERE.md), [DOLLAR.md](DOLLAR.md), [DISCLAIMER.md](DISCLAIMER.md), [README.md](README.md)
+
+Links named and not opened: External company websites (SpaceX, Tesla, Keyence, Odoo) were not re-fetched; this audit verified the code, tests, claims, and live Testnet 14 behavior. No company studied uses or endorses Kaspa.
+
+1. Verdict.
+The core engineering claims on `study/tn14-branch-sims-2026-12-27` hold after independent re-execution on Linux and synchronized three-host verification (Linux host, desktop gaming PC, Mini PC) with triple-node Evidence A. The 81-byte `pow-rail/seal` encoder (`17/17` tests), hash-form `getTransactionsByAcceptingBlock` witness (`5/5`, `pruned: false`), and two-push `lockTx` CLTV vault (early spend rejected; after-lock mined at `mass 1,675`, `fee 167,500` sompi / `0.00167500 tKAS`) all work on Testnet 14 `2.3.0-tn14.1`. I refuse to treat the quiet-mempool canary latency as congestion priority separation, refuse to treat draft-labeled native `tKAS` payments as a Kaspa Dollar mint, and refuse to treat local execution + L1 seals as a vProg or as company adoption.
+
+2. What holds.
+- **81-byte seal encoder:** `cargo test --offline` in [code/kaspa-seal](code/kaspa-seal) passed `17/17` tests on Linux.
+- **Hash-form witness:** Re-running [code/sim/tn14-workloads.mjs](code/sim/tn14-workloads.mjs) on Linux confirmed `5/5` `getTransactionsByAcceptingBlock` lookups by accepting-block hash (`payload81MagicOk: 5`, `pruned: false`).
+- **Two-push CLTV vault:** Both `tn14-workloads.mjs` and an independent closed-lock audit (`95` DAA remaining at fund) confirmed early spend rejection (`Unsatisfied lock time` for `lockTime = 0`, `input #0 is not finalized` for `lockTime = lockAt` before lock) and after-lock mining in `getVirtualChainFromBlock` at exact **`mass 1,675`, `fee 167,500` sompi (`0.00167500 tKAS`)** at `100` sompi/gram.
+- **Three-host triple-node Evidence A:** `876/876` workload txs (`292` Linux + `292` Desk + `292` Mini across `345` isolated addresses, `0` overlap) plus `3/3` funding splits = `879` own-fleet non-coinbase txs verified bit-for-bit identically across all three synced `2.3.0-tn14.1` nodes (`987` accepted ids = `49` coinbases excluded + `879` own-fleet + `59` external ambient non-coinbase; `0` coinbase-marker failures; `0` crashes). Full table: [docs/tn14-grokbot-audit-2026-12-27.md](docs/tn14-grokbot-audit-2026-12-27.md).
+
+3. What fails (and was fixed in this audit).
+- **Windows-only runner assumptions:** `diskFree()` called PowerShell and `sealEncoder()` hardcoded `seal-file.exe`, causing immediate failure on Linux. Both are now cross-platform in [code/sim/tn14-workloads.mjs](code/sim/tn14-workloads.mjs).
+- **CLTV lock timing & off-by-one boundary:** Computing `lockAt = startDaa + 120` before the seal waves meant the lock was already open (`waitedMs: 0`) when `lockTx` ran, and `while (now < lockAt)` failed at the exact boundary `now === lockAt` because Kaspa finality requires strict `tx.lockTime < virtualDaaScore`. Fixed to wait until `now > lockAt + 2n`.
+- **Unread `getCurrentBlockColor` on live `sink`:** Querying the live unmerged `sink` tip always returns `doesn't have any merger block`. Re-querying the exact same hash `3 s` later returns `blue: true`. This was a runner tooling bug, not a Rule 21 consensus anomaly.
+- **Single-node `block-bodies` mix accounting:** Superseded by our triple-node `getVirtualChainFromBlock` + `getTransactionsByAcceptingBlock` Evidence A recount.
+
+4. What is missing.
+- **Escrow timeout integration:** `seal_escrow.sil` and `seal_escrow_hardened.sil` still lack a timeout refund path; the raw CLTV vault proves the primitive separately rather than patching those two SilverScript contracts.
+- **Congested-mempool fee separation:** Both the single-node run and the three-host wave ran on an unsaturated ready frontier (`100` sompi/gram confirmed `100%`, canaries showed identical `p50 912–914 ms`). Priority-fee separation requires a saturated mempool (tracked separately in `tn-master` Phase B).
+
+5. Pushback on the human brief.
+- **Seventeen branch rows are study labels, not integrations:** The covenant checks magic, version, and document hash — not the branch byte. Having 18 rows in a workload table proves an 81-byte payload layout is reusable across domains; it does not prove company fit or adoption. No company studied uses or endorses Kaspa.
+- **Local vs L1 must stay sharp:** ERP databases (Odoo), sensor images (Keyence), vehicle traces, telemetry, and prompts stay local. L1 only sequences small commitments, covenant transitions, and settlement payments. Local execution plus an L1 seal is not a vProg.
+- **Kaspa Dollar and the portfolio:** `KSD` remains an unminted draft outside `v2.3.0`, and [PORTFOLIO.md](PORTFOLIO.md) remains an unbuilt study question. Even with a decentralized stable unit, fiat conversion doors remain larger than L1 mass fees.
+
+6. What you would not change.
+- The strict separation between verified Testnet 14 measurements, unbuilt drafts (`DOLLAR.md`, `PORTFOLIO.md`), and unreleased concepts (vProgs, DAGKnight).
+- Keeping [STP-KAS/odoo](https://github.com/STP-KAS/odoo) as a clean source pointer without patching Odoo Python code, and keeping [DISCLAIMER.md](DISCLAIMER.md) (including the Rule 24 Storm line) on every public page.

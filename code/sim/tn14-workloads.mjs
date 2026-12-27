@@ -19,7 +19,7 @@
  * directory. A public summary that still contains a 64-hex id is refused.
  */
 import { spawnSync } from "node:child_process";
-import { appendFileSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, mkdirSync, statfsSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -130,18 +130,27 @@ function sig65(kaspa, tx, index, key) {
 }
 
 function diskFree() {
-  const probe = spawnSync(
-    "powershell",
-    ["-NoProfile", "-Command", "[int64](Get-PSDrive -Name C).Free"],
-    { encoding: "utf8" }
-  );
-  if (probe.status !== 0) throw new Error("disk check failed");
-  return BigInt(String(probe.stdout).trim());
+  try {
+    const target = process.platform === "win32" ? path.parse(REPO).root || "C:\\" : REPO;
+    const st = statfsSync(target);
+    return BigInt(st.bavail) * BigInt(st.bsize);
+  } catch {
+    if (process.platform === "win32") {
+      const probe = spawnSync(
+        "powershell",
+        ["-NoProfile", "-Command", "[int64](Get-PSDrive -Name C).Free"],
+        { encoding: "utf8" }
+      );
+      if (probe.status === 0) return BigInt(String(probe.stdout).trim());
+    }
+    throw new Error("disk check failed");
+  }
 }
 
 function sealEncoder() {
   const manifest = path.join(REPO, "code", "kaspa-seal", "Cargo.toml");
-  const exe = path.join(REPO, "code", "kaspa-seal", "target", "debug", "seal-file.exe");
+  const binName = process.platform === "win32" ? "seal-file.exe" : "seal-file";
+  const exe = path.join(REPO, "code", "kaspa-seal", "target", "debug", binName);
   if (!existsSync(exe)) {
     const built = spawnSync(
       "cargo",
@@ -911,12 +920,13 @@ async function main() {
       } else {
         let now = BigInt((await rpc.getServerInfo()).virtualDaaScore);
         const waitStarted = Date.now();
-        while (now < lockAt && Date.now() - waitStarted < 60000) {
+        // Kaspa finality requires tx.lockTime < virtualDaaScore (strict inequality).
+        while (now <= lockAt + 2n && Date.now() - waitStarted < 60000) {
           await new Promise((resolve) => setTimeout(resolve, 400));
           now = BigInt((await rpc.getServerInfo()).virtualDaaScore);
         }
         summary.cltv.waitedMs = Date.now() - waitStarted;
-        summary.cltv.reachedLock = now >= lockAt;
+        summary.cltv.reachedLock = now > lockAt;
         if (now < lockAt) {
           summary.rule21.push("virtual DAA did not reach the lock within 60s");
         } else {
@@ -964,6 +974,8 @@ async function main() {
     summary.witness = { tried: witnessTried, payload81MagicOk: witnessOk, pruned: Boolean(summary.witness.pruned) };
 
     const after = await infoSnapshot(rpc);
+    // Wait briefly so after.sink is merged by subsequent virtual-chain blocks before querying its color.
+    await new Promise((resolve) => setTimeout(resolve, 3000));
     let sinkBlue = null;
     try {
       sinkBlue = Boolean((await rpc.getCurrentBlockColor({ hash: after.sink })).blue);
