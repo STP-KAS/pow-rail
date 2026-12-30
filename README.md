@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 # Not for sale
 
 **27 December 2026 verified Testnet 14 audit:** [docs/tn14-grokbot-audit-2026-12-27.md](docs/tn14-grokbot-audit-2026-12-27.md) | [docs/branch-rails-2026-12-27.md](docs/branch-rails-2026-12-27.md) | [code/covenant/timeout-vault.md](code/covenant/timeout-vault.md) | [GROKBOT.md](GROKBOT.md). No company studied uses or endorses Kaspa.
@@ -111,3 +115,12 @@ The fifteen November pages keep their company readings. A banner on each one poi
 **Pass dates.** 5 November 2026 for the pins and the closed rounds. 6 November 2026 for the first Kaspa Dollar reading. 11 November 2026 for the space-watts post. 20 December 2026 for the Testnet-10 execution logs. 26 December 2026 for this front, the rail page, the portfolio, Keyence, Odoo, and the Testnet 14 escrow log. All of them go stale. Check the link before repeating a status word.
 
 [Experimental. Not advice.](DISCLAIMER.md)
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
